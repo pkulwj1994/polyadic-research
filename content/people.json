@@ -9,7 +9,7 @@
     },
     "bio": {
       "en": "PhD in Mathematics, Peking University.",
-      "zh": "北京大学数学博士。"
+      "zh": "北京大学统计学博士。"
     },
     "website": "https://pkulwj1994.github.io/",
     "showProfileLink": true,
@@ -80,6 +80,54 @@
     "visible": true
   },
   {
+    "id": "zheyuan-hu",
+    "name": "Zheyuan Hu",
+    "initials": "ZH",
+    "role": {
+      "en": "Contributor",
+      "zh": "贡献者"
+    },
+    "bio": {
+      "en": "PhD in Computer Science, National University of Singapore.",
+      "zh": "新加坡国立大学计算机博士。"
+    },
+    "website": "https://scholar.google.com/citations?user=On2YFigAAAAJ&hl=zh-CN",
+    "showProfileLink": false,
+    "visible": true
+  },
+  {
+    "id": "yihong-luo",
+    "name": "Yihong Luo",
+    "initials": "YL",
+    "role": {
+      "en": "Contributor",
+      "zh": "贡献者"
+    },
+    "bio": {
+      "en": "PhD, Hong Kong University of Science and Technology.",
+      "zh": "香港科技大学博士。"
+    },
+    "website": "",
+    "showProfileLink": false,
+    "visible": true
+  },
+  {
+    "id": "xuantong-liu",
+    "name": "Xuantong Liu",
+    "initials": "XL",
+    "role": {
+      "en": "Contributor",
+      "zh": "贡献者"
+    },
+    "bio": {
+      "en": "PhD in Computer Science, Hong Kong University of Science and Technology.",
+      "zh": "香港科技大学计算机博士。"
+    },
+    "website": "",
+    "showProfileLink": false,
+    "visible": true
+  },
+  {
     "id": "hao-jiang",
     "name": "Hao Jiang",
     "initials": "HJ",
@@ -144,6 +192,22 @@
     "visible": true
   },
   {
+    "id": "yilun-zhong",
+    "name": "Yilun Zhong",
+    "initials": "YL",
+    "role": {
+      "en": "Contributor",
+      "zh": "贡献者"
+    },
+    "bio": {
+      "en": "Undergraduate, School of Statistics, Renmin University.",
+      "zh": "中国人民大学统计学院本科生。"
+    },
+    "website": "",
+    "showProfileLink": false,
+    "visible": true
+  },
+  {
     "id": "xinlang-cai",
     "name": "Xinlang Cai",
     "initials": "XC",
@@ -170,6 +234,22 @@
     "bio": {
       "en": "Undergraduate, SAGA Lab, The Chinese University of Hong Kong, Shenzhen.",
       "zh": "香港中文大学（深圳）SAGA Lab，本科生。"
+    },
+    "website": "",
+    "showProfileLink": false,
+    "visible": true
+  },
+  {
+    "id": "yuxuan-chen",
+    "name": "Yuxuan Chen",
+    "initials": "YC",
+    "role": {
+      "en": "Contributor",
+      "zh": "贡献者"
+    },
+    "bio": {
+      "en": "PhD in Computer Science, Hong Kong University of Science and Technology.",
+      "zh": "香港科技大学计算机博士。"
     },
     "website": "",
     "showProfileLink": false,
