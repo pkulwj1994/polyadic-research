@@ -35,3 +35,16 @@ The seven additional papers and their categories follow the project initiator's 
 | Confidence-Based Decoding | [arXiv record](https://arxiv.org/abs/2603.22248) | Initial arXiv submission, 2026-03-23 |
 
 Each card retains the PDF URL supplied by the project initiator and includes an editable BibTeX citation. The seven additional paper covers are original looping GIF animations with matching PNG posters in `assets/papers/`. Following the project initiator's visual correction, they match the existing covers' blue-gray background, navy serif titles, monospaced labels, flat blue modules and moving arrow markers. Each 800 × 640 GIF uses 60 frames, a shared 128-color palette, and a roughly six-second loop; the matching posters are 1600 × 1280. `scripts/create-additional-paper-animations.m` draws the artwork, encodes changed frame regions, and checks every decoded frame against the rendered pixels using ImageIO. They paraphrase conceptual workflows; they do not reproduce paper figures, sample outputs or benchmark measurements. The earlier static SVG drafts were removed. The existing paper cards, article translations and animations are retained.
+
+## Paper additions and public record update — December 23, 2026
+
+The project initiator supplied four public records. Open CDLM, RoboHarness-Zero, and VRBench are new entries with bilingual editorial summaries, paper/PDF links, BibTeX, and text covers. Open CDLM is appended to Continuous Diffusion Language Model; the two robotics papers are appended to Others in the supplied order.
+
+| Entry | Primary source | Date used in the card |
+| --- | --- | --- |
+| Open CDLM | [arXiv record](https://arxiv.org/abs/2611.27536) | Initial arXiv submission, 2026-11-20 |
+| RoboHarness-Zero | [arXiv record](https://arxiv.org/abs/2611.30550) | Initial arXiv submission, 2026-11-23 |
+| NIPSD | [Preprints.org record](https://www.preprints.org/manuscript/202611.3072) | Public posting date, 2026-11-30; submitted 2026-11-27 |
+| VRBench | [arXiv record](https://arxiv.org/abs/2611.41460) | Initial arXiv submission, 2026-11-30 |
+
+NIPSD was already present as `nipsd-2026`. Its card now links first to the supplied public record, uses that record's posting date, and includes the publication URL in its citation. The existing local manuscript PDF, summary, results, artwork, and category order are retained. The public record's authors and selected LangFlow results agree with the existing entry. These changes bring the site to 17 distinct papers.

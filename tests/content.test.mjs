@@ -97,12 +97,12 @@ test('research renders the requested category and item order, with empty categor
   const groups=[...html.matchAll(/<section class="research-group" id="research-category-([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
   assert.deepEqual(groups.map(match=>[match[1],[...match[2].matchAll(/id="(?:paper|post)-([^"]+)"/g)].map(item=>item[1])]),[
     ['blogs',['cdlm-for-dummies']],
-    ['continuous-diffusion',['langdit-2026','nipsd-2026','generative-gap-2026','convergeflow-2026']],
+    ['continuous-diffusion',['langdit-2026','nipsd-2026','generative-gap-2026','convergeflow-2026','open-cdlm-2026']],
     ['masked-diffusion',['didi-instruct-2025','ordergpt-2026','breaking-ar-bottleneck-2025','confidence-decoding-2026']],
     ['traditional-gpt',['prefixmemory-2025','any-order-gpt-2025','attention-sink-2026']],
-    ['others',['tdm-r1-2026','reward-instruct-2025','diff-instruct-2023']]
+    ['others',['tdm-r1-2026','reward-instruct-2025','diff-instruct-2023','roboharness-zero-2026','vrbench-2026']]
   ]);
-  assert.equal((html.match(/<h4 class="paper-title">/g) || []).length,15);
+  assert.equal((html.match(/<h4 class="paper-title">/g) || []).length,18);
   assert.ok(html.includes('data-en="Continuous Diffusion Language Model" data-zh="连续扩散语言模型"'));
   for(const match of groups)assert.ok(html.includes('href="#research-category-'+match[1]+'"'));
   data.posts[0].published=false;

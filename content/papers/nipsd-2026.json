@@ -3,7 +3,7 @@
   "category": "continuous-diffusion",
   "published": true,
   "order": 1,
-  "date": "2026-10-30",
+  "date": "2026-11-30",
   "title": "Understanding and Enabling Score Distillation in Continuous Diffusion Language Models",
   "authors": [
     "Hao Jiang",
@@ -25,13 +25,20 @@
   "links": [
     {
       "label": {
+        "en": "Read paper",
+        "zh": "阅读论文"
+      },
+      "url": "https://www.preprints.org/manuscript/202611.3072"
+    },
+    {
+      "label": {
         "en": "PDF",
         "zh": "PDF"
       },
       "url": "assets/papers/nipsd.pdf"
     }
   ],
-  "bibtex": "@unpublished{jiang2026understanding,\n  title={Understanding and Enabling Score Distillation in Continuous Diffusion Language Models},\n  author={Hao Jiang and Yujian Chen and Ruixi Chen and Yihong Luo and Guang Cheng and Weijian Luo and Tianyang Hu},\n  year={2026},\n  note={Preprint}\n}",
+  "bibtex": "@misc{jiang2026understanding,\n  title={Understanding and Enabling Score Distillation in Continuous Diffusion Language Models},\n  author={Hao Jiang and Yujian Chen and Ruixi Chen and Yihong Luo and Guang Cheng and Weijian Luo and Tianyang Hu},\n  year={2026},\n  month={nov},\n  howpublished={Preprints.org},\n  note={Preprint},\n  url={https://www.preprints.org/manuscript/202611.3072}\n}",
   "cover": {
     "kind": "image",
     "image": "assets/papers/nipsd-preview.gif",

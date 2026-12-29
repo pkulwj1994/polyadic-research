@@ -1,0 +1,47 @@
+{
+  "id": "vrbench-2026",
+  "category": "others",
+  "published": true,
+  "order": 4,
+  "date": "2026-11-30",
+  "title": "VRBench: Offline Evaluation of Robotic Manipulation Ability of VLMs",
+  "authors": [
+    "Yuxuan Chen",
+    "Yihao Shen",
+    "Xuantong Liu",
+    "Weijian Luo",
+    "Tianyang Hu",
+    "Yuan Yao"
+  ],
+  "status": {
+    "en": "PREPRINT",
+    "zh": "预印本"
+  },
+  "summary": {
+    "en": "VRBench evaluates vision-language models' robotic manipulation plans offline from calibrated multi-view observations, robot state, and task instructions. Across 50 RoboCasa tasks, it checks goal grounding, event order, kinematic tracking, and collision risk, and compares offline scores with closed-loop task outcomes.",
+    "zh": "VRBench 基于标定后的多视角观测、机器人状态与任务指令，离线评估视觉语言模型的机器人操作规划。在 50 类 RoboCasa 任务中检查目标定位、事件顺序、运动学跟踪与碰撞风险，并将离线评分与闭环任务结果对照。"
+  },
+  "links": [
+    {
+      "label": {
+        "en": "Read paper",
+        "zh": "阅读论文"
+      },
+      "url": "https://arxiv.org/abs/2611.41460"
+    },
+    {
+      "label": "PDF",
+      "url": "https://arxiv.org/pdf/2611.41460"
+    }
+  ],
+  "bibtex": "@misc{chen2026vrbench,\n  title={VRBench: Offline Evaluation of Robotic Manipulation Ability of VLMs},\n  author={Yuxuan Chen and Yihao Shen and Xuantong Liu and Weijian Luo and Tianyang Hu and Yuan Yao},\n  year={2026},\n  eprint={2611.41460},\n  archivePrefix={arXiv},\n  primaryClass={cs.RO},\n  url={https://arxiv.org/abs/2611.41460}\n}",
+  "cover": {
+    "kind": "text",
+    "title": "VRBench",
+    "eyebrow": "ROBOTIC MANIPULATION BENCHMARK",
+    "captionLines": [
+      "Action-level manipulation plans",
+      "Offline trajectory evaluation"
+    ]
+  }
+}

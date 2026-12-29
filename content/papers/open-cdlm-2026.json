@@ -1,0 +1,51 @@
+{
+  "id": "open-cdlm-2026",
+  "category": "continuous-diffusion",
+  "published": true,
+  "order": 8,
+  "date": "2026-11-20",
+  "title": "Open CDLM: A Benchmark and Library for Continuous Diffusion Language Models",
+  "authors": [
+    "Hao Jiang",
+    "Ruixi Chen",
+    "Jiayi Han",
+    "Yulei Sun",
+    "Yujian Chen",
+    "Gen Li",
+    "Brian K. Chen",
+    "Guang Cheng",
+    "Weijian Luo",
+    "Tianyang Hu"
+  ],
+  "status": {
+    "en": "PREPRINT",
+    "zh": "预印本"
+  },
+  "summary": {
+    "en": "Open CDLM introduces a benchmark and library design for reproducible evaluation of continuous diffusion language models. It examines the limits of likelihood bounds and common generation metrics, and uses Kernel Text Discrepancy alongside diversity, validity, and coverage diagnostics to compare generated and real text collections.",
+    "zh": "Open CDLM 提出面向连续扩散语言模型的评测基准与开源库设计，分析似然界与常见生成指标的局限，并结合核文本差异（KTD）及多样性、有效性和覆盖度诊断，对比生成文本与真实文本集合。"
+  },
+  "links": [
+    {
+      "label": {
+        "en": "Read paper",
+        "zh": "阅读论文"
+      },
+      "url": "https://arxiv.org/abs/2611.27536"
+    },
+    {
+      "label": "PDF",
+      "url": "https://arxiv.org/pdf/2611.27536"
+    }
+  ],
+  "bibtex": "@misc{jiang2026opencdlm,\n  title={Open CDLM: A Benchmark and Library for Continuous Diffusion Language Models},\n  author={Hao Jiang and Ruixi Chen and Jiayi Han and Yulei Sun and Yujian Chen and Gen Li and Brian K. Chen and Guang Cheng and Weijian Luo and Tianyang Hu},\n  year={2026},\n  eprint={2611.27536},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  url={https://arxiv.org/abs/2611.27536}\n}",
+  "cover": {
+    "kind": "text",
+    "title": "Open CDLM",
+    "eyebrow": "BENCHMARK & LIBRARY",
+    "captionLines": [
+      "Continuous diffusion language models",
+      "Model fit, diversity, and coverage"
+    ]
+  }
+}

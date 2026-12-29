@@ -1,0 +1,47 @@
+{
+  "id": "roboharness-zero-2026",
+  "category": "others",
+  "published": true,
+  "order": 3,
+  "date": "2026-11-23",
+  "title": "Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero",
+  "authors": [
+    "Yihao Shen",
+    "Yuxuan Chen",
+    "Xuantong Liu",
+    "Jun Gao",
+    "Weijian Luo",
+    "Tianyang Hu"
+  ],
+  "status": {
+    "en": "PREPRINT",
+    "zh": "预印本"
+  },
+  "summary": {
+    "en": "RoboHarness-Zero separates high-level robotic task supervision from continuous control. A vision-language model plans and monitors execution around a frozen vision-language-action policy, intervening when instructions or progress need correction. The same supervision rules transfer across policies through lightweight adapters, with experiments on RoboCasa365.",
+    "zh": "RoboHarness-Zero 将机器人任务的高层规划与连续控制分离：由视觉语言模型负责零样本规划、进度监控与必要干预，固定的视觉语言动作策略负责精细动作。通过轻量接口适配不同策略，并在 RoboCasa365 上评估。"
+  },
+  "links": [
+    {
+      "label": {
+        "en": "Read paper",
+        "zh": "阅读论文"
+      },
+      "url": "https://arxiv.org/abs/2611.30550"
+    },
+    {
+      "label": "PDF",
+      "url": "https://arxiv.org/pdf/2611.30550"
+    }
+  ],
+  "bibtex": "@misc{shen2026bodyandsoul,\n  title={Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero},\n  author={Yihao Shen and Yuxuan Chen and Xuantong Liu and Jun Gao and Weijian Luo and Tianyang Hu},\n  year={2026},\n  eprint={2611.30550},\n  archivePrefix={arXiv},\n  primaryClass={cs.RO},\n  url={https://arxiv.org/abs/2611.30550}\n}",
+  "cover": {
+    "kind": "text",
+    "title": "Body and Soul",
+    "eyebrow": "ROBOHARNESS-ZERO",
+    "captionLines": [
+      "VLM planning and supervision",
+      "Frozen VLA continuous control"
+    ]
+  }
+}
